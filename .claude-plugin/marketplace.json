@@ -1,0 +1,23 @@
+{
+  "name": "cow-wizard",
+  "owner": {
+    "name": "Southern Opossum Gaming"
+  },
+  "plugins": [
+    {
+      "name": "gdscript-lsp",
+      "description": "GDScript language server bridge for Godot 4 editor (connects to built-in LSP on port 6005)",
+      "version": "0.1.0",
+      "source": "./plugins/gdscript-lsp",
+      "lspServers": {
+        "gdscript": {
+          "command": "node",
+          "args": ["/home/oma/Projects/SOG/cow-wizard-godot-mcp/lsp-bridge/bridge.js"],
+          "extensionToLanguage": {
+            ".gd": "gdscript"
+          }
+        }
+      }
+    }
+  ]
+}
